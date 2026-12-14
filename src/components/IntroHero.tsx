@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, MotionConfig } from "framer-motion";
-import { ArrowDown } from "lucide-react";
+import { ArrowDown, Download } from "lucide-react";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -32,7 +32,7 @@ export default function IntroHero() {
     <MotionConfig reducedMotion="user">
       <section
         id="hero"
-        className="relative max-w-[1150px] mx-auto px-6 md:px-12 pt-10 md:pt-28 pb-14 md:pb-20 md:min-h-[85svh] flex flex-col"
+        className="relative max-w-[1150px] mx-auto px-6 md:px-12 pt-10 md:pt-28 pb-8 md:pb-20 md:min-h-[85svh] flex flex-col"
       >
         {/* Top meta row */}
         <motion.div
@@ -42,8 +42,25 @@ export default function IntroHero() {
           <span>Portfolio — {new Date().getFullYear()}</span>
         </motion.div>
 
+        {/* Phones only: photo above the name (desktop shows it in the sidebar) */}
+        <motion.div {...fade(0.15)} className="md:hidden mt-10 flex flex-col items-center gap-4">
+          <div className="w-[230px] h-[230px] rounded-full overflow-hidden border border-white/10 bg-[#111]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/image(4).webp" alt="Muhammad Dzaki Abrar" className="w-full h-full object-cover object-top" />
+          </div>
+          <a
+            href="/cv.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-[13px] text-white/60 underline underline-offset-4 decoration-white/20 active:text-white"
+          >
+            <Download size={13} />
+            Download CV
+          </a>
+        </motion.div>
+
         {/* Name */}
-        <h1 className="mt-auto pt-20 md:pt-16 font-serif font-normal text-white leading-[0.9] tracking-[-0.02em] text-[19vw] sm:text-[15vw] md:text-[min(13.5vw,168px)]">
+        <h1 className="mt-auto pt-10 md:pt-16 font-serif font-normal text-white leading-[0.9] tracking-[-0.02em] text-[19vw] sm:text-[15vw] md:text-[min(13.5vw,168px)]">
           <MaskLine delay={0.25}>Muhammad</MaskLine>
           <MaskLine delay={0.37} className="italic text-white/85 md:pl-[0.9em]">
             Dzaki Abrar

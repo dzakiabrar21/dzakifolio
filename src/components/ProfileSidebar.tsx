@@ -23,7 +23,7 @@ export default function ProfileSidebar() {
     <div className="flex flex-col items-center md:items-start gap-6 w-full max-w-[300px] mx-auto md:mx-0">
       {/* Profile photo — round, left-aligned with the links below */}
       <div className="flex flex-col items-center md:items-start gap-4 animate-fade-up delay-0">
-        <div className="w-[230px] h-[230px] md:w-[260px] md:h-[260px] md:ml-5 rounded-full overflow-hidden border border-white/10 bg-[#111]">
+        <div className="hidden md:block w-[260px] h-[260px] md:ml-5 rounded-full overflow-hidden border border-white/10 bg-[#111]">
           <img
             src="/images/image(4).webp"
             alt="Muhammad Dzaki Abrar"
@@ -32,7 +32,7 @@ export default function ProfileSidebar() {
             className="w-full h-full object-cover object-top"
           />
         </div>
-        <p className="w-[230px] md:w-[260px] md:ml-5 text-center font-mono text-[10.5px] tracking-[0.18em] uppercase text-white/45">English · Indonesian</p>
+        <p className="hidden md:block w-[260px] md:ml-5 text-center font-mono text-[10.5px] tracking-[0.18em] uppercase text-white/45">English · Indonesian</p>
       </div>
 
       {/* Download CV */}

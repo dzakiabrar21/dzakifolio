@@ -20,7 +20,7 @@ export default function Home() {
       <div className="max-w-[1150px] mx-auto px-6 md:px-12 pt-6 md:pt-16">
         <div className="flex flex-col md:flex-row gap-10 md:gap-16 relative">
           {/* LEFT SIDEBAR — 40% width, Fixed/Sticky */}
-          <aside className="w-full md:w-[40%] flex-shrink-0 md:sticky md:top-24 md:h-fit pt-4 md:pt-8">
+          <aside className="hidden md:block w-full md:w-[40%] flex-shrink-0 md:sticky md:top-24 md:h-fit pt-4 md:pt-8">
             <ProfileSidebar />
           </aside>
 
