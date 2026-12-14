@@ -20,9 +20,9 @@ export default function ProfileSidebar() {
   };
 
   return (
-    <div className="flex flex-col items-start gap-6 w-full max-w-[300px]">
+    <div className="flex flex-col items-center md:items-start gap-6 w-full max-w-[300px] mx-auto md:mx-0">
       {/* Profile photo — round, left-aligned with the links below */}
-      <div className="flex flex-col items-start gap-4 animate-fade-up delay-0">
+      <div className="flex flex-col items-center md:items-start gap-4 animate-fade-up delay-0">
         <div className="w-[230px] h-[230px] md:w-[260px] md:h-[260px] md:ml-5 rounded-full overflow-hidden border border-white/10 bg-[#111]">
           <img
             src="/images/image(4).webp"
